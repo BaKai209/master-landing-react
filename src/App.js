@@ -6,14 +6,18 @@ import Features from './components/features/Features';
 import Analytics from './components/Analitytics/Analytics';
 import Infrastructure from './components/Infrastructure/Infrastructure';
 import PreCalificadorEstetico from './components/PrecalificadorEstetico';
-import CotizadorShowNa from './components/CotizadorExclusive';
 import {Analytics as VercelAnalytics} from '@vercel/analytics/react';
 import DrivingSchoolModule from './components/DrivingSchoolModule';
-
+import TodoResorteCatalog from './components/TodoResorteCatalog';
 function App() {
 
   // Detecta Si el enlace Viene con ?escuela=
   const isDrivingSchool = new URLSearchParams(window.location.search).has('escuela');
+  const params = new URLSearchParams(window.location.search);
+if (params.get('escuela') === 'Todo-Resorte' || params.get('cliente') === 'Todo-Resorte') {
+  return <TodoResorteCatalog />;
+}
+
 
 
   return (
@@ -30,9 +34,6 @@ function App() {
       <PreCalificadorEstetico />
       <DrivingSchoolModule />
       </>)}
-      {/*<CotizadorShowNa />*/}   
-
-
       <VercelAnalytics />
     </div>
   );
