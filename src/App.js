@@ -9,6 +9,9 @@ import PreCalificadorEstetico from './components/PrecalificadorEstetico';
 import {Analytics as VercelAnalytics} from '@vercel/analytics/react';
 import DrivingSchoolModule from './components/DrivingSchoolModule';
 import TodoResorteCatalog from './components/TodoResorteCatalog';
+import TodoResorteHojaFisica from './components/TodoResorteHojaFisica';
+
+
 function App() {
 
   // Detecta Si el enlace Viene con ?escuela=
@@ -17,6 +20,12 @@ function App() {
 if (params.get('escuela') === 'Todo-Resorte' || params.get('cliente') === 'Todo-Resorte') {
   return <TodoResorteCatalog />;
 }
+
+if (params.get('cliente') === 'Todo-Resorte-Hoja') {
+  return <TodoResorteHojaFisica />;
+}
+
+
 
 
 
