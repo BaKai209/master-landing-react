@@ -10,6 +10,7 @@ import {Analytics as VercelAnalytics} from '@vercel/analytics/react';
 import DrivingSchoolModule from './components/DrivingSchoolModule';
 import TodoResorteCatalog from './components/TodoResorteCatalog';
 import TodoResorteHojaFisica from './components/TodoResorteHojaFisica';
+import SayGabTienda from './components/SayGabTienda';
 
 
 function App() {
@@ -25,7 +26,9 @@ if (params.get('cliente') === 'Todo-Resorte-Hoja') {
   return <TodoResorteHojaFisica />;
 }
 
-
+if (params.get('cliente') === 'SayGab') {
+  return <SayGabTienda />;
+}
 
 
 
