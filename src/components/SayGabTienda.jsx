@@ -5,9 +5,9 @@ const PRODUCTOS_SAYGAB = [
     id: 'SG-01',
     nombre: 'Camiseta Oversize Graphic Edition',
     tela: 'Poliéster de Alta Densidad • Caída Estructurada',
-    precioDetal: '$55.000',
-    precioMayor: '$38.000 (desde 6 und)',
-    img: '/productos/saygab-1.png',
+    precioDetal: '$60.000',
+    precioMayor: '$45.000 (desde 6 und)',
+    img: '/productosSayGab/saygab-01.png',
   },
   {
     id: 'SG-02',
@@ -15,7 +15,7 @@ const PRODUCTOS_SAYGAB = [
     tela: 'Poliéster Alta Densidad • Cero Deformación',
     precioDetal: '$95.000',
     precioMayor: '$68.000 (desde 6 und)',
-    img: '/productos/saygab-2.png',
+    img: '/productosSayGab/saygab-02.png',
   },
   {
     id: 'SG-03',
@@ -23,7 +23,7 @@ const PRODUCTOS_SAYGAB = [
     tela: 'Tejido Cerrado Premium • Acabado Impecable',
     precioDetal: '$50.000',
     precioMayor: '$35.000 (desde 6 und)',
-    img: '/productos/saygab-3.png',
+    img: '/productosSayGab/saygab-03.png',
   },
 ];
 
@@ -32,7 +32,7 @@ export default function SayGabTienda() {
   const [modalidad, setModalidad] = useState('Al Detal');
 
   // Reemplaza este número por el WhatsApp real de la dueña de SAYGAB (con 57 adelante)
-  const WHATSAPP_SAYGAB = '573124828850';
+  const WHATSAPP_SAYGAB = '573108173741';
 
   useEffect(() => {
     document.title = 'SAYGAB | Catálogo Oficial & Pedidos WhatsApp';
@@ -40,7 +40,7 @@ export default function SayGabTienda() {
 
   const pedirProducto = (prod) => {
     const mensaje = `Hola SAYGAB 👋 Quiero pedir:\n• Prenda: *${prod.nombre}* (${prod.id})\n• Modalidad: *${modalidad}*\n• Talla: *${talla}*\n¿Me confirman disponibilidad y envío?`;
-    window.open(`https://wa.me{WHATSAPP_SAYGAB}?text=${encodeURIComponent(mensaje)}`, '_blank');
+    window.open(`https://wa.me/${WHATSAPP_SAYGAB}?text=${encodeURIComponent(mensaje)}`, '_blank');
   };
 
   return (
@@ -48,7 +48,7 @@ export default function SayGabTienda() {
       {/* Encabezado Editorial */}
       <header style={{ background: '#18181B', color: '#F4EFEA', padding: '22px 16px', textAlign: 'center', borderBottom: '2px solid #B5A89B' }}>
         <div style={{ fontSize: '11px', letterSpacing: '0.22em', color: '#D6CCC2', marginBottom: '6px' }}>
-          COLECCIÓN ESENCIAL • DROP 01
+          COLECCIÓN ESPECIAL DECEMBRINA
         </div>
         <h1 style={{ margin: 0, fontSize: '28px', letterSpacing: '0.16em', fontWeight: 800 }}>SAYGAB</h1>
         <p style={{ margin: '6px 0 0', fontSize: '12.5px', color: '#E5E7EB' }}>
@@ -89,7 +89,7 @@ export default function SayGabTienda() {
             2. SELECCIONA TU TALLA:
           </div>
           <div style={{ display: 'flex', gap: '8px' }}>
-            {['S', 'M', 'L', 'XL'].map((t) => (
+            {['S', 'M', 'L', 'XL', 'XXL'].map((t) => (
               <button
                 key={t}
                 type="button"
@@ -114,7 +114,7 @@ export default function SayGabTienda() {
       </section>
 
       {/* Catálogo de Prendas */}
-      <main style={{ maxWidth: '520px', margin: '0 auto', padding: '10px 16px 32px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
+      <main style={{ maxWidth: '520px', margin: '0 auto', padding: '10px 16px 32px', display: 'flex', flexDirection: 'column', gap: '14px',}}>
         {PRODUCTOS_SAYGAB.map((prod) => (
           <div key={prod.id} style={{ background: '#FFFFFF', border: '1px solid #D6CCC2', borderRadius: '10px', overflow: 'hidden' }}>
             <div style={{ background: '#EFEAE4', height: '190px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -122,7 +122,7 @@ export default function SayGabTienda() {
                 src={prod.img}
                 alt={prod.nombre}
                 onError={(e) => { e.currentTarget.style.display = 'none'; }}
-                style={{ maxHeight: '175px', maxWidth: '90%', objectFit: 'contain' }}
+                style={{ maxHeight: '180px', maxWidth: '90%', objectFit: 'contain' }}
               />
             </div>
             <div style={{ padding: '14px' }}>
