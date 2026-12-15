@@ -72,6 +72,30 @@ const PRODUCTOS_SAYGAB = [
     precioMayor: '$60.000 (desde 6 und)',
     img: '/productosSayGab/saygab-09.png',
   },
+  {
+    id: 'SG-10',
+    nombre: 'Camiseta Oversize CLEMONT Edition',
+    tela: 'Poliéster Alta Densidad • Cero Deformación',
+    precioDetal: '$60.000',
+    precioMayor: '$45.000 (desde 6 und)',
+    img: '/productosSayGab/saygab-10.png',
+  },
+  {
+    id: 'SG-11',
+    nombre: 'Camiseta Oversize FENDI Edition',
+    tela: 'Poliéster Alta Densidad • Cero Deformación',
+    precioDetal: '$60.000',
+    precioMayor: '$45.000 (desde 6 und)',
+    img: '/productosSayGab/saygab-11.png',
+  },
+  {
+    id: 'SG-12',
+    nombre: 'Camiseta Oversize GOLD Edition',
+    tela: 'Poliéster Alta Densidad • Cero Deformación',
+    precioDetal: '$60.000',
+    precioMayor: '$45.000 (desde 6 und)',
+    img: '/productosSayGab/saygab-12.png',
+  },
 
 ];
 
